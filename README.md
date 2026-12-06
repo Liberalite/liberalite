@@ -1,16 +1,25 @@
-## Hi there 👋
+# Octavian Lojnita
 
-<!--
-**Liberalite/liberalite** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build the infrastructure that AI agents and money run on.
 
-Here are some ideas to get you started:
+**Founder & CTO of [Alpha Harness](https://alphaharness.ai)**: guardrails and memory for 18 AI coding tools, from Claude Code to Cursor. Commands and file access are checked before they run.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Founder & CTO of [Freed Finance](https://freed.finance)**: one app for all your money. Self custodial, across 19 EVM chains, Solana and native Bitcoin.
+
+Before that: ten years of Solidity, bridge contracts that a major exchange still runs as its settlement layer, and engineering teams of up to 21 as CTO and fractional CTO.
+
+## Public work
+
+- [ccip-hardhat](https://github.com/RandomizerNetwork/ccip-hardhat): Chainlink CCIP ERC20 multi token private beta
+- [ccip-multichain-raffle](https://github.com/BTCLottery/ccip-multichain-raffle): Bitcoin Lottery Protocol multichain raffle on Chainlink CCIP
+- [No-Loss-Lottery](https://github.com/BTCLottery/No-Loss-Lottery): no loss lottery distribution with Chainlink VRF and Keepers
+- [Sashimi-Tests](https://github.com/liberalite/Sashimi-Tests): Sashimi fork experiments
+- [Loom-Nonce-Middlewares](https://github.com/liberalite/Loom-Nonce-Middlewares): Loom transaction nonce tests
+
+## Stack
+
+Rust · TypeScript · Python · Solidity · Dart and Flutter · local LLM inference · hybrid RAG · multi agent orchestration
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/octavian-lojnita/) · [X](https://x.com/octavianlojnita) · [Toptal](https://www.toptal.com/developers/resume/octavian-lojnita)
