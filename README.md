@@ -2,7 +2,7 @@
 
 I build the infrastructure that AI agents and money run on.
 
-**Founder & CTO of [Alpha Harness](https://alphaharness.ai)**: guardrails and memory for 18 AI coding tools, from Claude Code to Cursor. Commands and file access are checked before they run.
+**Founder & CTO of [Alpha Harness](https://alphaharness.ai)**: guardrails and memory for 18+ AI coding tools, from Claude Code to Cursor. Commands and file access are checked before they run.
 
 **Founder & CTO of [Freed Finance](https://freed.finance)**: one app for all your money. Self custodial, across 19 EVM chains, Solana and native Bitcoin.
 
