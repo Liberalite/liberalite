@@ -13,7 +13,7 @@ Before that: ten years of Solidity, bridge contracts that a major exchange still
 - [ccip-hardhat](https://github.com/RandomizerNetwork/ccip-hardhat): Chainlink CCIP ERC20 multi token private beta
 - [ccip-multichain-raffle](https://github.com/BTCLottery/ccip-multichain-raffle): Bitcoin Lottery Protocol multichain raffle on Chainlink CCIP
 - [No-Loss-Lottery](https://github.com/BTCLottery/No-Loss-Lottery): no loss lottery distribution with Chainlink VRF and Keepers
-- [Sashimi-Tests](https://github.com/liberalite/Sashimi-Tests): Sashimi fork experiments
+- [CCIP-Frontend-SDK](https://github.com/BTCLottery/ccip-frontend): Bitcoin Lottery CCIP Constelation Hackathon experiments
 - [Loom-Nonce-Middlewares](https://github.com/liberalite/Loom-Nonce-Middlewares): Loom transaction nonce tests
 
 ## Stack
